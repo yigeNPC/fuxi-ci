@@ -62,6 +62,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Mrioosts/uefi-fuxi
+          ref: c69d1d7d50a15fe1ec2f1f778489a1717510797a
           path: uefi-fuxi
           submodules: recursive
       - name: fuxi 8+256 dram window
