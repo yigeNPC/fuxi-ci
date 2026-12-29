@@ -1,3 +1,4 @@
+
 name: package-r85-mrio-appleid-8g-outside-memory
 
 # Standard UniXNU packaging workflow (docs/porting/packaging.md).
@@ -43,7 +44,7 @@ concurrency:
 
 jobs:
   package:
-    runs-on: macos-26
+    runs-on: macos-26-intel
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
